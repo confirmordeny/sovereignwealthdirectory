@@ -1,6 +1,6 @@
 A few notes on the criteria for inclusion.
 
-There is no universally accepted definition of sovereign wealth fund.
+There is curremtly no universally accepted definition of sovereign wealth fund.
 
 # Included
 * Currency stabilisation funds are included.
@@ -10,3 +10,4 @@ There is no universally accepted definition of sovereign wealth fund.
 * Development and reconstruction funds.
 * Nuclear decommissioning funds.
 * Insurance, pension and social security funds are generally excluded.
+* State-owned enterprises providing goods or services (e.g. state-owned railway operators) are excluded.
