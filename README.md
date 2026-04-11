@@ -16,5 +16,5 @@ In some cases, it may be possible to make contributions to this repo available u
 
 # Acknowledgements
 Sources consulted included:
-* [Wikipedia:Sovereign wealth fund](https://en.wikipedia.org/wiki/Sovereign_wealth_fund)
+* [Wikipedia: Sovereign wealth fund](https://en.wikipedia.org/wiki/Sovereign_wealth_fund)
 * [Wikipedia: List of sovereign wealth funds by country](https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds_by_country)
