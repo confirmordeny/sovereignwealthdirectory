@@ -1,5 +1,8 @@
 # Sovereign wealth directory
-A directory of sovereign wealth funds
+A directory of sovereign wealth funds.
+
+# Main output
+*[Sovereign wealth directory CSV file](https://github.com/confirmordeny/sovereignwealthdirectory/blob/main/data/sovereign-wealth-funds.csv)
 
 # Not endorsed by anyone
 This repo is not endorsed by any international organisation, government or public authority anywhere in the world. In fact, this repo is not currently endorsed by anyone.
