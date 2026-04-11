@@ -1,5 +1,5 @@
-# Sovereign wealth directory
-A directory of sovereign wealth funds.
+# What is it?
+A directory of sovereign wealth funds in a CSV file.
 
 # Main output
 * [Sovereign wealth directory CSV file](https://github.com/confirmordeny/sovereignwealthdirectory/blob/main/data/sovereign-wealth-funds.csv)
