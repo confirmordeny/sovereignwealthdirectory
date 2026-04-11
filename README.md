@@ -13,3 +13,8 @@ Copyright © Confirmordeny 2026 released under a Creative Commons Attribution Sh
 The author of this repository respects intellectual property rights. If you believe any content here infringes your copyright, please raise an issue on the repo.
 
 In some cases, it may be possible to make contributions to this repo available under other licences. Please get in touch if this is something you would like to explore.
+
+# Acknowledgements
+Sources consulted included:
+* [Wikipedia:Sovereign wealth fund](https://en.wikipedia.org/wiki/Sovereign_wealth_fund)
+* [Wikipedia: List of sovereign wealth funds by country](https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds_by_country)
