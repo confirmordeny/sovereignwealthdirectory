@@ -1,2 +1,12 @@
 # Sovereign wealth directory
-directory of sovereign wealth funds
+A directory of sovereign wealth funds
+
+# Not endorsed by anyone
+This repo is not endorsed by any international organisation, government or public authority anywhere in the world. In fact, this repo is not currently endorsed by anyone.
+
+# Copyright
+Copyright © Confirmordeny 2026 released under a Creative Commons Attribution Share Alike 4.0 International
+
+The author of this repository respects intellectual property rights. If you believe any content here infringes your copyright, please raise an issue on the repo.
+
+In some cases, it may be possible to make contributions to this repo available under other licences. Please get in touch if this is something you would like to explore.
