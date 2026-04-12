@@ -13,6 +13,13 @@ This repo is not endorsed by any international organisation, government or publi
 ## Using this repo
 The content of this repo should not be relied upon as legal or professional advice.
 
+## Contributing
+
+We welcome contributions.
+
+## Code of conduct
+This is being worked on but in the meantime please be nice to others.
+
 ## Copyright
 Copyright © Confirmordeny 2026 released under a Creative Commons Attribution Share Alike 4.0 International
 
