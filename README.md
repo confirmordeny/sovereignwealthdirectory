@@ -18,7 +18,7 @@ The content of this repo should not be relied upon as legal or professional advi
 We welcome contributions.
 
 ## Code of conduct
-This is being worked on but in the meantime please be nice to others.
+See [Code of conduct](CODE_OF_CONDUCT.md).
 
 ## Copyright
 Copyright © Confirmordeny 2026 released under a Creative Commons Attribution Share Alike 4.0 International
